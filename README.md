@@ -1,34 +1,34 @@
-# 🛡️ SMS Spam Detection using Machine Learning
+#  SMS Spam Detection using Machine Learning
 
 A Machine Learning and Natural Language Processing (NLP) based web application that classifies SMS messages as **Spam** or **Ham (Legitimate)**. The project compares multiple machine learning algorithms, performs text preprocessing, generates insightful visualizations, and provides an interactive Streamlit web interface for real-time predictions.
 
 ---
 
-## 🚀 Features
+##  Features
 
-- 📱 Real-time SMS Spam Detection
-- 🤖 Multiple Machine Learning Models
+-  Real-time SMS Spam Detection
+-  Multiple Machine Learning Models
   - Multinomial Naive Bayes
   - Logistic Regression
   - Support Vector Machine (SVM)
   - Random Forest
-- 🧹 Advanced Text Preprocessing
+-  Advanced Text Preprocessing
   - Lowercase conversion
   - URL removal
   - Stopword removal
   - Stemming
   - TF-IDF Vectorization
-- 📊 Exploratory Data Analysis (EDA)
-- 📈 Model Performance Comparison
-- 🎯 Confusion Matrix
-- 📉 ROC Curve Analysis
-- ☁️ Word Cloud Visualization
-- 📋 Batch Message Analysis
-- 🌐 Interactive Streamlit Web Application
+-  Exploratory Data Analysis (EDA)
+-  Model Performance Comparison
+-  Confusion Matrix
+-  ROC Curve Analysis
+-  Word Cloud Visualization
+-  Batch Message Analysis
+-  Interactive Streamlit Web Application
 
 ---
 
-# 📂 Project Structure
+#  Project Structure
 
 ```
 sms-spam-detection/
@@ -61,7 +61,7 @@ sms-spam-detection/
 
 ---
 
-# 🛠️ Technologies Used
+#  Technologies Used
 
 - Python
 - Scikit-learn
@@ -76,7 +76,7 @@ sms-spam-detection/
 
 ---
 
-# ⚙️ Machine Learning Workflow
+#  Machine Learning Workflow
 
 ```
 SMS Message
@@ -99,7 +99,7 @@ Spam / Ham
 
 ---
 
-# 📊 Models Used
+#  Models Used
 
 | Model | Purpose |
 |--------|---------|
@@ -110,7 +110,7 @@ Spam / Ham
 
 ---
 
-# 📈 Visualizations
+#  Visualizations
 
 The project automatically generates:
 
@@ -125,7 +125,7 @@ The project automatically generates:
 
 ---
 
-# 💻 Installation
+#  Installation
 
 Clone the repository
 
@@ -147,7 +147,7 @@ pip install -r requirements.txt
 
 ---
 
-# ▶️ Train the Model
+#  Train the Model
 
 ```bash
 python model.py
@@ -165,7 +165,7 @@ This command will:
 
 ---
 
-# 🚀 Run the Application
+#  Run the Application
 
 ```bash
 python -m streamlit run app.py
@@ -179,7 +179,7 @@ http://localhost:8501
 
 ---
 
-# 📌 Future Improvements
+#  Future Improvements
 
 - Deep Learning (LSTM/Bi-LSTM)
 - BERT-based Spam Detection
@@ -191,7 +191,7 @@ http://localhost:8501
 
 ---
 
-# 🎯 Applications
+#  Applications
 
 - SMS Spam Filtering
 - Mobile Security
@@ -201,7 +201,7 @@ http://localhost:8501
 
 ---
 
-# 📚 Dataset
+#  Dataset
 
 **SMS Spam Collection Dataset**
 
@@ -209,6 +209,6 @@ Source: UCI Machine Learning Repository
 
 ---
 
-# 👨‍💻 Author
+#  Author
 
 **Shanmukha Sai**
